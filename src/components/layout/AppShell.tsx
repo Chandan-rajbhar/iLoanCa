@@ -1,9 +1,7 @@
 import React from 'react';
-import { Monitor, Smartphone } from 'lucide-react';
 import { useAppState } from '../../hooks/useAppState';
 import { useDragToScroll } from '../../hooks/useDragToScroll';
 import { useViewportFrame } from '../../hooks/useViewportFrame';
-import { config } from '../../config';
 
 interface AppShellProps {
   children: React.ReactNode;
@@ -11,43 +9,12 @@ interface AppShellProps {
 
 export const AppShell: React.FC<AppShellProps> = ({ children }) => {
   const { appShellRef } = useAppState();
-  const { isDesktopFinePointer, desktopWidescreen, toggleDesktopWidescreen } =
-    useViewportFrame();
+  const { isDesktopFinePointer, desktopWidescreen } = useViewportFrame();
   useDragToScroll(appShellRef);
 
   if (isDesktopFinePointer) {
     return (
       <div id="desktop-stage" className={desktopWidescreen ? 'is-widescreen' : ''}>
-        {/* Subtle ambient desktop label & viewport preview switch */}
-        <div className="fixed top-4 left-5 right-5 flex items-center justify-between text-heroText/80 text-xs pointer-events-none z-10">
-          <div className="flex items-center gap-2 pointer-events-auto">
-            <span className="font-serif font-bold text-sm text-heroText">{config.appName}</span>
-            <span className="px-2 py-0.5 rounded-full bg-heroText/10 text-[11px] font-medium">
-              NMLS #{config.nmlsCompany}
-            </span>
-          </div>
-          <button
-            type="button"
-            onClick={toggleDesktopWidescreen}
-            className="pointer-events-auto inline-flex items-center gap-1.5 rounded-full bg-heroText/10 hover:bg-heroText/20 px-3 py-1.5 text-[11px] font-semibold text-heroText transition-colors border border-heroText/15"
-            aria-label={
-              desktopWidescreen ? 'Switch to Redmi 12 5G frame' : 'Switch to expanded desktop view'
-            }
-          >
-            {desktopWidescreen ? (
-              <>
-                <Smartphone className="w-3.5 h-3.5" />
-                <span>Redmi 12 5G Frame</span>
-              </>
-            ) : (
-              <>
-                <Monitor className="w-3.5 h-3.5" />
-                <span>Expand Desktop View</span>
-              </>
-            )}
-          </button>
-        </div>
-
         <div id="phone-bezel">
           {/* Redmi 12 5G centered punch-hole front camera */}
           {!desktopWidescreen && (
