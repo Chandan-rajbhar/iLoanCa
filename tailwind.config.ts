@@ -1,0 +1,60 @@
+import type { Config } from 'tailwindcss';
+
+const config: Config = {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        bg: 'var(--bg)',
+        section: 'var(--section)',
+        surface: 'var(--surface)',
+        tint: 'var(--tint)',
+        hero: 'var(--hero)',
+        heroDeep: 'var(--hero-deep)',
+        heroText: 'var(--hero-text)',
+        primary: 'var(--primary)',
+        onPrimary: 'var(--on-primary)',
+        primarySoft: 'var(--primary-soft)',
+        accent: 'var(--accent)',
+        accentHover: 'var(--accent-hover)',
+        accentActive: 'var(--accent-active)',
+        accentBright: 'var(--accent-bright)',
+        onAccent: 'var(--on-accent)',
+        accentSoft: 'var(--accent-soft)',
+        ink: 'var(--ink)',
+        muted: 'var(--muted)',
+        border: 'var(--border)',
+        success: 'var(--success)',
+        successSoft: 'var(--success-soft)',
+        warning: 'var(--warning)',
+        warningSoft: 'var(--warning-soft)',
+        danger: 'var(--danger)',
+        dangerSoft: 'var(--danger-soft)',
+        catConformingStrip: 'var(--cat-conforming-strip)',
+        catConformingBg: 'var(--cat-conforming-bg)',
+        catConformingInk: 'var(--cat-conforming-ink)',
+        catGovStrip: 'var(--cat-gov-strip)',
+        catGovBg: 'var(--cat-gov-bg)',
+        catGovInk: 'var(--cat-gov-ink)',
+        catVaStrip: 'var(--cat-va-strip)',
+        catVaBg: 'var(--cat-va-bg)',
+        catVaInk: 'var(--cat-va-ink)',
+        catJumboStrip: 'var(--cat-jumbo-strip)',
+        catJumboBg: 'var(--cat-jumbo-bg)',
+        catJumboInk: 'var(--cat-jumbo-ink)',
+      },
+      fontFamily: {
+        serif: ['Roboto', 'system-ui', '-apple-system', 'sans-serif'],
+        sans: ['Roboto', 'system-ui', '-apple-system', 'sans-serif'],
+        jakarta: ['Roboto', 'system-ui', '-apple-system', 'sans-serif'],
+      },
+      boxShadow: {
+        card: 'var(--shadow-card)',
+        float: 'var(--shadow-float)',
+      },
+    },
+  },
+  plugins: [],
+};
+
+export default config;

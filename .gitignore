@@ -1,0 +1,60 @@
+#Design Refrence
+stitch_save_financial_california_mortgage_app/
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.development
+.env.development.local
+.env.production
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cache
+.cache/
+.vite/
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# Temporary files
+tmp/
+temp/
+
+# Firebase
+.firebase/
+
+# Netlify
+.netlify/
+
+# Vercel
+.vercel/
+
+# Miscellaneous
+*.bak
+*.tmp
+*.jpg

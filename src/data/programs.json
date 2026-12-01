@@ -1,0 +1,855 @@
+[
+  {
+    "id": "conventional",
+    "code": "01 / CONFORMING",
+    "name": "Conventional (Fannie & Freddie)",
+    "shortName": "Conventional",
+    "categoryAccent": "conforming",
+    "tabGroup": "Purchase",
+    "tags": ["Purchase", "Refinance & Equity"],
+    "minCredit": 620,
+    "minDownLabel": "3% (1st-Time) / 5%",
+    "minDownPct": 3,
+    "maxLoanLabel": "$855,400 std / $1,283,100 high-cost",
+    "rateRange": "5.875% – 6.375%",
+    "summary": "Gold-standard conforming loans tailored for primary residences, second homes, and low-rate California purchases.",
+    "bestFor": "W-2 borrowers with 620+ credit & 3%+ down",
+    "whoItFits": [
+      "First-time California buyers with as little as 3% down",
+      "Repeat buyers putting 5% to 20%+ down looking for lowest wholesale rates",
+      "Homeowners refinancing to drop mortgage insurance or shorten term"
+    ],
+    "documents": [
+      "Government photo ID",
+      "30 days of recent pay stubs",
+      "Last 2 years of W-2s (and 1040s if applicable)",
+      "Last 2 months of bank & investment statements"
+    ],
+    "benefits": [
+      "Private mortgage insurance (PMI) cancels automatically at 78% LTV",
+      "Up to $1,283,100 high-cost county limits in coastal California",
+      "Eligible for our $500 Best Price Guarantee"
+    ],
+    "faqs": [
+      {
+        "q": "Can I put 3% down without being a first-time buyer?",
+        "a": "3% down is generally reserved for first-time buyers (or HomeReady/Home Possible income-eligible buyers). Repeat buyers start at 5% down."
+      },
+      {
+        "q": "When does PMI drop off?",
+        "a": "You can request PMI removal once your loan reaches 80% LTV with an updated payment history, and it automatically terminates at 78% of original value."
+      }
+    ]
+  },
+  {
+    "id": "fha",
+    "code": "02 / GOVERNMENT",
+    "name": "FHA Insured Loan",
+    "shortName": "FHA",
+    "categoryAccent": "government",
+    "tabGroup": "Purchase",
+    "tags": ["Purchase", "Refinance & Equity"],
+    "minCredit": 580,
+    "minDownLabel": "3.5% Down",
+    "minDownPct": 3.5,
+    "maxLoanLabel": "County FHA limit (up to $1,283,100)",
+    "rateRange": "5.625% – 6.125%",
+    "summary": "Flexible government-backed underwriting with forgiving debt-to-income ratios and low 3.5% down payment.",
+    "bestFor": "Buyers with 580+ credit or higher DTI ratios",
+    "whoItFits": [
+      "Buyers rebuilding credit or with scores starting at 580",
+      "Households needing higher debt-to-income flexibility",
+      "Buyers layering CalHFA down payment assistance"
+    ],
+    "documents": [
+      "Government photo ID",
+      "30 days of pay stubs & 2 years W-2s",
+      "2 months bank statements (gift letters if applicable)"
+    ],
+    "benefits": [
+      "100% of the 3.5% down payment can come from gift funds or approved grants",
+      "Lower credit-score pricing hits compared to conventional loans",
+      "Eligible for FHA Streamline Refinance later without full appraisal"
+    ],
+    "faqs": [
+      {
+        "q": "Does FHA require mortgage insurance?",
+        "a": "Yes, FHA includes an upfront mortgage insurance premium (1.75% financed) and an annual MIP paid monthly."
+      }
+    ]
+  },
+  {
+    "id": "va",
+    "code": "03 / VETERANS",
+    "name": "VA Home Loan",
+    "shortName": "VA Loan",
+    "categoryAccent": "veterans",
+    "tabGroup": "Purchase",
+    "tags": ["Purchase", "Refinance & Equity"],
+    "minCredit": 580,
+    "minDownLabel": "0% Down ($0 PMI)",
+    "minDownPct": 0,
+    "maxLoanLabel": "No VA cap w/ full entitlement",
+    "rateRange": "5.500% – 5.990%",
+    "summary": "Earned benefit for veterans, active-duty military, and eligible surviving spouses with 0% down and zero monthly PMI.",
+    "bestFor": "Active military, veterans & eligible spouses",
+    "whoItFits": [
+      "Eligible veterans and service members with a Certificate of Eligibility (COE)",
+      "Zero-down buyers in high-cost California counties",
+      "Current VA borrowers using VA IRRRL streamline refinancing"
+    ],
+    "documents": [
+      "Certificate of Eligibility (COE) / DD-214",
+      "Government photo ID & 2 months bank statements",
+      "30 days pay stubs / LES & 2 years W-2s"
+    ],
+    "benefits": [
+      "0% down payment with no monthly mortgage insurance ever",
+      "Wholesale VA rates are consistently among the lowest in the market",
+      "Eligible for Save Financial's $500 Best Price Guarantee"
+    ],
+    "faqs": [
+      {
+        "q": "Is there a loan limit on VA loans?",
+        "a": "With full VA entitlement, there is no statutory loan limit—borrowers can finance $1.5M+ with 0% down subject to lender approval."
+      }
+    ]
+  },
+  {
+    "id": "usda",
+    "code": "04 / GOVERNMENT",
+    "name": "USDA Rural Development",
+    "shortName": "USDA",
+    "categoryAccent": "government",
+    "tabGroup": "Purchase",
+    "tags": ["Purchase"],
+    "minCredit": 640,
+    "minDownLabel": "0% Down",
+    "minDownPct": 0,
+    "maxLoanLabel": "Subject to income & area caps",
+    "rateRange": "5.625% – 6.125%",
+    "summary": "Zero-down financing for primary residences located in USDA-eligible suburban and rural California communities.",
+    "bestFor": "Zero-down buyers in eligible CA zones",
+    "whoItFits": [
+      "Moderate-income households purchasing in USDA-designated California zones",
+      "Buyers seeking 100% financing without military service eligibility"
+    ],
+    "documents": [
+      "Government photo ID",
+      "Pay stubs, W-2s & 2 years tax returns for household income verification",
+      "2 months asset statements"
+    ],
+    "benefits": [
+      "0% down payment required",
+      "Lower guarantee fee than standard FHA mortgage insurance"
+    ],
+    "faqs": [
+      {
+        "q": "Are parts of California eligible for USDA?",
+        "a": "Yes—many areas in the Central Valley, Foothills, Inland Empire outskirts, and Northern California qualify by address."
+      }
+    ]
+  },
+  {
+    "id": "jumbo",
+    "code": "05 / HIGH BALANCE",
+    "name": "California Wholesale Jumbo",
+    "shortName": "Jumbo",
+    "categoryAccent": "jumbo",
+    "tabGroup": "Purchase",
+    "tags": ["Purchase", "Refinance & Equity"],
+    "minCredit": 700,
+    "minDownLabel": "10% Down (no PMI options)",
+    "minDownPct": 10,
+    "maxLoanLabel": "Up to $10,000,000",
+    "rateRange": "6.125% – 6.625%",
+    "summary": "Institutional wholesale jumbo pricing for loans exceeding county conforming caps—with 10% down options up to $2.5M+.",
+    "bestFor": "Coastal CA luxury buyers above county limits",
+    "whoItFits": [
+      "Buyers in Orange County, LA, San Diego & Bay Area exceeding $1,283,100",
+      "Borrowers with strong reserves and 700+ credit scores"
+    ],
+    "documents": [
+      "Government photo ID",
+      "2 years tax returns & W-2s (or alt-doc options)",
+      "2-3 months asset & retirement reserve statements"
+    ],
+    "benefits": [
+      "Borrow up to $10M through wholesale private-bank outlets",
+      "10% down options with no monthly PMI on select tiers",
+      "Fixed 30-yr, 15-yr, and 7/6 or 10/6 ARM structures"
+    ],
+    "faqs": [
+      {
+        "q": "How many months of reserves do Jumbo lenders want?",
+        "a": "Typically 6 to 12 months of PITI reserves depending on loan size and LTV; retirement accounts often count at 60-70%."
+      }
+    ]
+  },
+  {
+    "id": "dscr",
+    "code": "06 / INVESTOR DSCR",
+    "name": "DSCR Investor Cashflow Loan",
+    "shortName": "DSCR",
+    "categoryAccent": "jumbo",
+    "tabGroup": "Investor & Specialty",
+    "tags": ["Investor & Specialty", "Purchase", "Refinance & Equity"],
+    "minCredit": 640,
+    "minDownLabel": "20% – 25% Down",
+    "minDownPct": 20,
+    "maxLoanLabel": "Up to $3,500,000",
+    "rateRange": "6.750% – 7.625%",
+    "summary": "Qualify purely on property rental cashflow (Gross Rent / PITIA)—no personal tax returns, W-2s, or DTI calculation required.",
+    "bestFor": "Real estate investors & LLC acquisitions",
+    "whoItFits": [
+      "Buy-and-hold residential or short-term rental investors",
+      "Borrowers vesting title in an LLC or S-Corp",
+      "Investors scaling beyond 10 Financed Properties"
+    ],
+    "documents": [
+      "Government photo ID",
+      "Executed lease agreement or appraiser 1007 rent schedule",
+      "2 months bank statements for down payment & reserves",
+      "LLC formation docs (if closing in an entity)"
+    ],
+    "benefits": [
+      "No personal tax returns, pay stubs, or employment verification",
+      "LLC vesting permitted at closing",
+      "Options available down to 0.75x DSCR or No-Ratio tiers"
+    ],
+    "faqs": [
+      {
+        "q": "What is a good DSCR ratio?",
+        "a": "A DSCR of 1.00 or higher means monthly gross rent covers the full PITIA payment. Ratios of 1.20+ unlock the sharpest wholesale pricing."
+      }
+    ]
+  },
+  {
+    "id": "bank-statement",
+    "code": "07 / SELF-EMPLOYED",
+    "name": "12 / 24-Month Bank Statement",
+    "shortName": "Bank Statement",
+    "categoryAccent": "conforming",
+    "tabGroup": "Self-Employed",
+    "tags": ["Self-Employed", "Purchase", "Refinance & Equity"],
+    "minCredit": 640,
+    "minDownLabel": "10% Down",
+    "minDownPct": 10,
+    "maxLoanLabel": "Up to $3,000,000+",
+    "rateRange": "6.875% – 7.500%",
+    "summary": "Built for 1099 contractors, founders, and business owners—qualify using 12 or 24 months of business or personal bank deposits instead of tax returns.",
+    "bestFor": "Self-employed borrowers with heavy tax write-offs",
+    "whoItFits": [
+      "Self-employed business owners whose Schedule C/K-1 shows low net income after write-offs",
+      "1099 consultants, medical/legal practitioners, and agency founders"
+    ],
+    "documents": [
+      "Government photo ID",
+      "12 or 24 consecutive months of business or personal bank statements",
+      "Business license, CPA letter, or SOS filing confirming 2+ yrs self-employment"
+    ],
+    "benefits": [
+      "No federal tax returns or IRS 4506-C transcripts required",
+      "10% down up to $1.5M–$3M depending on credit tier",
+      "Standard 50% expense factor or custom CPA expense letter"
+    ],
+    "faqs": [
+      {
+        "q": "Do you count 100% of my business deposits?",
+        "a": "Lenders typically apply a standard 50% expense factor (or lower if a CPA provides a custom expense ratio letter) to your eligible business deposits."
+      }
+    ]
+  },
+  {
+    "id": "pnl-loan",
+    "code": "08 / SELF-EMPLOYED",
+    "name": "CPA Profit & Loss (P&L) Loan",
+    "shortName": "P&L Only",
+    "categoryAccent": "conforming",
+    "tabGroup": "Self-Employed",
+    "tags": ["Self-Employed", "Purchase", "Refinance & Equity"],
+    "minCredit": 660,
+    "minDownLabel": "15% Down (85% LTV)",
+    "minDownPct": 15,
+    "maxLoanLabel": "Up to $3,000,000",
+    "rateRange": "6.990% – 7.625%",
+    "summary": "Qualify with a 12 or 24-month Profit & Loss statement signed by your CPA or tax preparer—no bank statement line-item auditing.",
+    "bestFor": "Business owners with an established CPA",
+    "whoItFits": [
+      "Established business owners (2+ years) with clean CPA-prepared financials",
+      "Borrowers with multiple operating accounts who prefer a single P&L summary"
+    ],
+    "documents": [
+      "Government photo ID",
+      "12 or 24-month P&L signed by a licensed CPA/EA/CTEC",
+      "2 months recent bank statements for asset verification"
+    ],
+    "benefits": [
+      "Faster underwriting without 24 months of deposit reconciliation",
+      "Up to 85% LTV on primary residence purchases"
+    ],
+    "faqs": [
+      {
+        "q": "Who can sign the P&L statement?",
+        "a": "Typically an independent CPA, Enrolled Agent (EA), or licensed tax preparer who prepared your prior returns."
+      }
+    ]
+  },
+  {
+    "id": "asset-depletion",
+    "code": "09 / ASSET QUALIFY",
+    "name": "Asset Depletion / Utilization",
+    "shortName": "Asset Depletion",
+    "categoryAccent": "jumbo",
+    "tabGroup": "Self-Employed",
+    "tags": ["Self-Employed", "Investor & Specialty", "Purchase"],
+    "minCredit": 640,
+    "minDownLabel": "~25% Down",
+    "minDownPct": 25,
+    "maxLoanLabel": "Up to $5,000,000",
+    "rateRange": "6.875% – 7.500%",
+    "summary": "Turn liquid investments, brokerage accounts, or cash reserves into qualifying monthly income without employment or pay stubs.",
+    "bestFor": "Retirees & high-net-worth borrowers",
+    "whoItFits": [
+      "Retirees or early-retired borrowers living off liquid assets",
+      "Founders post-exit with substantial brokerage or trust assets"
+    ],
+    "documents": [
+      "Government photo ID",
+      "2–3 months of liquid bank, brokerage, or retirement statements"
+    ],
+    "benefits": [
+      "No W-2s, pay stubs, or ongoing business income needed",
+      "Assets are divided over 60–84 months (program dependent) to create qualifying income"
+    ],
+    "faqs": [
+      {
+        "q": "Do retirement accounts count if I am under 59.5?",
+        "a": "Yes—many wholesale asset-depletion programs count 70%–80% of IRA/401(k) balances even before distribution age."
+      }
+    ]
+  },
+  {
+    "id": "heloc",
+    "code": "10 / HOME EQUITY",
+    "name": "Standalone HELOC (Up to 90% CLTV)",
+    "shortName": "HELOC",
+    "categoryAccent": "government",
+    "tabGroup": "Refinance & Equity",
+    "tags": ["Refinance & Equity", "Purchase"],
+    "minCredit": 660,
+    "minDownLabel": "Keep 10% Equity (90% CLTV)",
+    "minDownPct": 10,
+    "maxLoanLabel": "$50,000 – $500,000+",
+    "rateRange": "Prime + 0.50% – 1.75%",
+    "summary": "Tap California home equity up to 90% CLTV without touching your low-rate 1st mortgage—available standalone or as a purchase piggyback.",
+    "bestFor": "Homeowners keeping a 2%–4% first mortgage",
+    "whoItFits": [
+      "Homeowners funding remodels, ADUs, or debt payoff without refinancing their 1st lien",
+      "Buyers pairing an 80/10/10 piggyback HELOC to avoid Jumbo pricing"
+    ],
+    "documents": [
+      "Government photo ID",
+      "Current mortgage statement & homeowners insurance declaration",
+      "Income docs (W-2, tax returns, or bank statement options)"
+    ],
+    "benefits": [
+      "Preserves your existing low-rate first mortgage 100% intact",
+      "Draw only what you need and pay interest only on the drawn balance",
+      "Fast 7–14 day digital or notary closing options"
+    ],
+    "faqs": [
+      {
+        "q": "Can I get a HELOC on an investment property?",
+        "a": "Select wholesale lenders offer HELOCs on second homes and investment properties up to 75%–80% CLTV."
+      }
+    ]
+  },
+  {
+    "id": "heloan",
+    "code": "11 / HOME EQUITY",
+    "name": "Fixed-Rate Home Equity Loan (HELOAN)",
+    "shortName": "HELOAN",
+    "categoryAccent": "government",
+    "tabGroup": "Refinance & Equity",
+    "tags": ["Refinance & Equity"],
+    "minCredit": 660,
+    "minDownLabel": "Up to 85–90% CLTV",
+    "minDownPct": 10,
+    "maxLoanLabel": "$50,000 – $1,000,000",
+    "rateRange": "7.250% – 8.375% Fixed",
+    "summary": "Lump-sum fixed-rate 2nd mortgage from $50K to $1M with predictable monthly payments and up to 85–90% CLTV depending on source.",
+    "bestFor": "Borrowers wanting fixed 2nd-lien payments",
+    "whoItFits": [
+      "Homeowners wanting rate certainty instead of a variable Prime-indexed line",
+      "Self-employed borrowers using bank statement 2nd-lien programs"
+    ],
+    "documents": [
+      "Government photo ID",
+      "Current 1st mortgage statement & insurance dec page",
+      "Income or bank statement documentation"
+    ],
+    "benefits": [
+      "Fixed interest rate for 10, 15, 20, or 30 years",
+      "Up to $1M loan amount on high-value California homes",
+      "Leaves your low-rate 1st mortgage untouched"
+    ],
+    "faqs": [
+      {
+        "q": "HELOC vs HELOAN—what is the difference?",
+        "a": "A HELOC is a revolving variable-rate credit line; a HELOAN is a one-time lump sum with a fixed interest rate."
+      }
+    ]
+  },
+  {
+    "id": "cash-out-refi",
+    "code": "12 / REFINANCE",
+    "name": "Cash-Out Refinance",
+    "shortName": "Cash-Out Refi",
+    "categoryAccent": "conforming",
+    "tabGroup": "Refinance & Equity",
+    "tags": ["Refinance & Equity"],
+    "minCredit": 620,
+    "minDownLabel": "Up to 80% LTV Primary",
+    "minDownPct": 20,
+    "maxLoanLabel": "Up to $3,000,000+",
+    "rateRange": "6.125% – 6.750%",
+    "summary": "Replace your existing mortgage with a new first lien and pull out up to 80% of your primary home's value in tax-free cash.",
+    "bestFor": "Consolidating debt or funding major projects",
+    "whoItFits": [
+      "Homeowners consolidating high-APR credit cards or personal loans",
+      "Borrowers funding ADU builds or buying an investment property with equity"
+    ],
+    "documents": [
+      "Government photo ID & current mortgage statement",
+      "Homeowners insurance policy",
+      "Pay stubs / W-2s or self-employed bank statements"
+    ],
+    "benefits": [
+      "Single consolidated monthly payment at wholesale first-lien rates",
+      "Includes federal 3-day right of rescission protection on primary homes"
+    ],
+    "faqs": [
+      {
+        "q": "How long does a California cash-out refinance take?",
+        "a": "Most wholesale refinances close in ~21 days, plus the mandatory 3-business-day rescission period before funds disburse."
+      }
+    ]
+  },
+  {
+    "id": "rate-term-refi",
+    "code": "13 / REFINANCE",
+    "name": "Rate & Term Refinance",
+    "shortName": "Rate/Term Refi",
+    "categoryAccent": "conforming",
+    "tabGroup": "Refinance & Equity",
+    "tags": ["Refinance & Equity"],
+    "minCredit": 620,
+    "minDownLabel": "Up to 95–97% LTV",
+    "minDownPct": 5,
+    "maxLoanLabel": "Conforming & Jumbo tiers",
+    "rateRange": "5.875% – 6.375%",
+    "summary": "Lower your interest rate, remove monthly PMI, or switch from an ARM/30-year into a 15-year fixed term.",
+    "bestFor": "Lowering monthly payments or dropping PMI",
+    "whoItFits": [
+      "Homeowners who bought at peak rates looking to drop payment",
+      "Borrowers with 20%+ appreciation looking to eliminate FHA MIP or PMI"
+    ],
+    "documents": [
+      "Government photo ID",
+      "Current mortgage statement & homeowners insurance",
+      "Income & asset docs"
+    ],
+    "benefits": [
+      "Appraisal waivers frequently available on conforming refinances",
+      "Eligible for our $500 Best Price Guarantee"
+    ],
+    "faqs": [
+      {
+        "q": "When does a refinance break even?",
+        "a": "Divide your total closing costs by your monthly savings—most borrowers target a break-even of 18–24 months or less."
+      }
+    ]
+  },
+  {
+    "id": "first-time-buyer",
+    "code": "14 / CALIFORNIA DPA",
+    "name": "First-Time Buyer (CalHFA & Dream For All)",
+    "shortName": "CalHFA / FTHB",
+    "categoryAccent": "government",
+    "tabGroup": "Purchase",
+    "tags": ["Purchase"],
+    "minCredit": 640,
+    "minDownLabel": "0% – 3% Out of Pocket",
+    "minDownPct": 0,
+    "maxLoanLabel": "CalHFA income & price limits",
+    "rateRange": "Program-Set + Wholesale",
+    "summary": "California state down payment and closing cost assistance programs including CalHFA MyHome, ZIP, and Dream For All shared appreciation.",
+    "bestFor": "First-time CA buyers needing down payment help",
+    "whoItFits": [
+      "California residents who have not owned a home in the past 3 years",
+      "Buyers meeting county CalHFA income limits"
+    ],
+    "documents": [
+      "Government photo ID",
+      "8-hour HUD-approved homebuyer education certificate",
+      "Pay stubs, W-2s, tax returns & bank statements"
+    ],
+    "benefits": [
+      "Deferred-payment junior loans cover up to 3.5%–20% down payment/closing costs",
+      "Pairs with FHA or Conventional 3% down first mortgages"
+    ],
+    "faqs": [
+      {
+        "q": "Do I have to repay CalHFA assistance monthly?",
+        "a": "MyHome and Dream For All are deferred junior liens—no monthly payments until you sell, refinance, or pay off the home."
+      }
+    ]
+  },
+  {
+    "id": "investment-property",
+    "code": "15 / INVESTOR",
+    "name": "Conventional Investment Property",
+    "shortName": "Investment",
+    "categoryAccent": "conforming",
+    "tabGroup": "Investor & Specialty",
+    "tags": ["Investor & Specialty", "Purchase", "Refinance & Equity"],
+    "minCredit": 640,
+    "minDownLabel": "15% – 20% Down",
+    "minDownPct": 15,
+    "maxLoanLabel": "Conforming & High Balance",
+    "rateRange": "6.500% – 7.125%",
+    "summary": "Traditional Fannie/Freddie financing for 1–4 unit California rentals using tax returns and 75% of projected rental income.",
+    "bestFor": "Full-doc investors seeking lower agency rates",
+    "whoItFits": [
+      "W-2 or full-doc investors buying 1–4 unit rentals",
+      "Borrowers with under 10 financed properties"
+    ],
+    "documents": [
+      "Government photo ID & 2 years tax returns",
+      "Lease agreements / 1007 rent schedule",
+      "2 months asset reserve statements"
+    ],
+    "benefits": [
+      "Lower interest rates than Non-QM when full income documentation qualifies",
+      "15% down allowed on single-family investment purchases"
+    ],
+    "faqs": [
+      {
+        "q": "Can I use future rent to help qualify?",
+        "a": "Yes, typically 75% of the appraiser's market rent (Form 1007) can offset the new mortgage payment."
+      }
+    ]
+  },
+  {
+    "id": "fix-and-flip",
+    "code": "16 / REHAB INVESTOR",
+    "name": "Fix & Flip Renovation Bridge",
+    "shortName": "Fix & Flip",
+    "categoryAccent": "jumbo",
+    "tabGroup": "Investor & Specialty",
+    "tags": ["Investor & Specialty", "Purchase"],
+    "minCredit": 640,
+    "minDownLabel": "10% – 20% Down + Rehab",
+    "minDownPct": 15,
+    "maxLoanLabel": "Up to 90% LTC / 75% ARV",
+    "rateRange": "9.500% – 11.250% IO",
+    "summary": "Short-term interest-only acquisition + 100% rehab draw financing based on After-Repair Value (ARV) for experienced or first-time flippers.",
+    "bestFor": "Value-add investors & rehab projects",
+    "whoItFits": [
+      "Investors acquiring distressed properties needing kitchen/bath/structural rehab",
+      "LLC borrowers wanting 7–14 day closes to win cash-style offers"
+    ],
+    "documents": [
+      "Purchase contract & itemized rehab scope of work",
+      "Entity docs & 2 months liquidity statements"
+    ],
+    "benefits": [
+      "Close in 7–14 days with light documentation",
+      "Up to 100% of construction budget funded via milestone draws"
+    ],
+    "faqs": [
+      {
+        "q": "What is the typical loan term?",
+        "a": "12 to 18 months interest-only with no prepayment penalty if you sell or refinance into a DSCR loan early."
+      }
+    ]
+  },
+  {
+    "id": "hard-money",
+    "code": "17 / PRIVATE EQUITY",
+    "name": "California Hard Money / Private",
+    "shortName": "Hard Money",
+    "categoryAccent": "jumbo",
+    "tabGroup": "Investor & Specialty",
+    "tags": ["Investor & Specialty"],
+    "minCredit": 550,
+    "minDownLabel": "25% – 35% Equity",
+    "minDownPct": 25,
+    "maxLoanLabel": "$100,000 – $5,000,000+",
+    "rateRange": "9.750% – 11.990% IO",
+    "summary": "Asset-based private financing for urgent closes, probate/auction properties, or non-standard collateral where speed matters most.",
+    "bestFor": "3–7 day closings & distressed collateral",
+    "whoItFits": [
+      "Real estate investors competing against all-cash offers",
+      "Properties in probate, unpermitted condition, or mid-litigation"
+    ],
+    "documents": [
+      "Property address, purchase contract or equity summary",
+      "Exit strategy summary & entity docs"
+    ],
+    "benefits": [
+      "Close in as little as 5 business days",
+      "Equity-focused underwriting with minimal credit hurdles"
+    ],
+    "faqs": [
+      {
+        "q": "Is hard money available for primary residences?",
+        "a": "Hard money loans are strictly for business-purpose investment or commercial properties."
+      }
+    ]
+  },
+  {
+    "id": "bridge-loan",
+    "code": "18 / TRANSITION",
+    "name": "Buy-Before-You-Sell Bridge Loan",
+    "shortName": "Bridge Loan",
+    "categoryAccent": "jumbo",
+    "tabGroup": "Investor & Specialty",
+    "tags": ["Investor & Specialty", "Purchase"],
+    "minCredit": 680,
+    "minDownLabel": "Combined equity-backed",
+    "minDownPct": 20,
+    "maxLoanLabel": "Up to $4,000,000",
+    "rateRange": "8.500% – 9.750% IO",
+    "summary": "Unlock equity from your departing California residence to make a strong non-contingent offer on your next home before selling.",
+    "bestFor": "Move-up buyers selling an existing home",
+    "whoItFits": [
+      "Homeowners with significant equity who want to move once without a sale contingency"
+    ],
+    "documents": [
+      "Current mortgage statement & departing home listing/value",
+      "Income & asset verification"
+    ],
+    "benefits": [
+      "Remove home-sale contingency in competitive California bidding",
+      "Pay off the bridge balance when your prior home sells"
+    ],
+    "faqs": [
+      {
+        "q": "How long can I hold a bridge loan?",
+        "a": "Typically 6 to 12 months while your departing property is staged, listed, and sold."
+      }
+    ]
+  },
+  {
+    "id": "itin",
+    "code": "19 / SPECIALTY",
+    "name": "ITIN Homebuyer Mortgage",
+    "shortName": "ITIN Loan",
+    "categoryAccent": "government",
+    "tabGroup": "Investor & Specialty",
+    "tags": ["Investor & Specialty", "Purchase"],
+    "minCredit": 640,
+    "minDownLabel": "15% – 20% Down",
+    "minDownPct": 15,
+    "maxLoanLabel": "Up to $1,500,000",
+    "rateRange": "7.250% – 8.250%",
+    "summary": "Dedicated financing for Individual Taxpayer Identification Number (ITIN) holders living and working in California—no SSN required.",
+    "bestFor": "Non-citizen residents filing with an ITIN",
+    "whoItFits": [
+      "California taxpayers using an IRS ITIN letter and valid foreign passport/matrícula",
+      "W-2 or self-employed ITIN borrowers with 2 years of tax filings"
+    ],
+    "documents": [
+      "IRS ITIN Assignment Letter & valid photo ID",
+      "2 years ITIN tax returns or 12 months bank statements",
+      "2 months asset statements"
+    ],
+    "benefits": [
+      "Alternative credit history accepted when FICO is thin",
+      "15%–20% down options for primary residences"
+    ],
+    "faqs": [
+      {
+        "q": "Do I need a Social Security Number for an ITIN loan?",
+        "a": "No—your active IRS ITIN and valid government/consular photo ID are sufficient."
+      }
+    ]
+  },
+  {
+    "id": "foreign-national",
+    "code": "20 / INTERNATIONAL",
+    "name": "Foreign National Investor & 2nd Home",
+    "shortName": "Foreign National",
+    "categoryAccent": "jumbo",
+    "tabGroup": "Investor & Specialty",
+    "tags": ["Investor & Specialty", "Purchase"],
+    "minCredit": 0,
+    "minDownLabel": "25% – 30% Down",
+    "minDownPct": 25,
+    "maxLoanLabel": "Up to $3,500,000",
+    "rateRange": "7.375% – 8.375%",
+    "summary": "Financing for international buyers purchasing California investment properties or vacation homes without U.S. credit or income history.",
+    "bestFor": "Non-U.S. residents investing in California",
+    "whoItFits": [
+      "International citizens holding a valid passport and visa (or visa-waiver country)",
+      "Cross-border investors qualifying via DSCR or foreign CPA income letter"
+    ],
+    "documents": [
+      "Valid passport & visa (if applicable)",
+      "2 months seasoned liquid funds (U.S. or foreign bank)",
+      "Foreign credit reference letters or DSCR rent schedule"
+    ],
+    "benefits": [
+      "No U.S. FICO score or SSN required",
+      "Pairs with DSCR rental qualification on California properties"
+    ],
+    "faqs": [
+      {
+        "q": "Do my down payment funds need to be in a U.S. bank?",
+        "a": "Usually funds must be transferred to a U.S. account or escrow prior to closing, though seasoning can be shown in your foreign bank."
+      }
+    ]
+  },
+  {
+    "id": "no-ratio",
+    "code": "21 / NO-INCOME",
+    "name": "No-Ratio / WVOE & Community Alt-Doc",
+    "shortName": "No-Ratio",
+    "categoryAccent": "jumbo",
+    "tabGroup": "Self-Employed",
+    "tags": ["Self-Employed", "Investor & Specialty", "Purchase"],
+    "minCredit": 680,
+    "minDownLabel": "20% – 25% Down",
+    "minDownPct": 20,
+    "maxLoanLabel": "Up to $3,000,000",
+    "rateRange": "7.250% – 8.125%",
+    "summary": "No Debt-to-Income (DTI) ratio calculated on the loan application—great for complex financials, commission earners, or rapid investment deals.",
+    "bestFor": "Complex income profiles & zero-DTI underwriting",
+    "whoItFits": [
+      "Borrowers with complex multi-entity tax returns who have strong credit and 20–25% down",
+      "Investors purchasing properties where rent is below 1.0x DSCR"
+    ],
+    "documents": [
+      "Government photo ID",
+      "6–12 months liquid reserve statements",
+      "Standard appraisal & title review"
+    ],
+    "benefits": [
+      "No income section or DTI verification on select No-Ratio investor/CDFI tiers",
+      "Streamlined documentation list"
+    ],
+    "faqs": [
+      {
+        "q": "Are primary-residence No-Ratio loans available?",
+        "a": "Yes, via select CDFI/Non-QM primary programs with 20%+ down and strong liquid reserves."
+      }
+    ]
+  },
+  {
+    "id": "construction",
+    "code": "22 / BUILD & ADU",
+    "name": "New Construction & ADU Financing",
+    "shortName": "Construction",
+    "categoryAccent": "conforming",
+    "tabGroup": "Investor & Specialty",
+    "tags": ["Investor & Specialty", "Purchase", "Refinance & Equity"],
+    "minCredit": 680,
+    "minDownLabel": "10% – 20% Down / Land Equity",
+    "minDownPct": 15,
+    "maxLoanLabel": "Up to $4,000,000",
+    "rateRange": "7.125% – 8.250%",
+    "summary": "Single-close Construction-to-Permanent loans and California ADU build financing—lock your permanent rate upfront with interest-only draws during build.",
+    "bestFor": "Custom home builds & California ADU additions",
+    "whoItFits": [
+      "Lot owners building a custom California home",
+      "Homeowners adding a backyard ADU using projected post-build value"
+    ],
+    "documents": [
+      "Signed fixed-price contract with licensed CA general contractor",
+      "Approved plans, permits & cost breakdown",
+      "Full income & asset package"
+    ],
+    "benefits": [
+      "One-time close saves duplicate closing costs",
+      "Land equity can count toward your down payment"
+    ],
+    "faqs": [
+      {
+        "q": "Can I use my existing land as the down payment?",
+        "a": "Yes—in most construction loans, equity in land you already own counts toward the required down payment."
+      }
+    ]
+  },
+  {
+    "id": "reverse",
+    "code": "23 / SENIOR 62+",
+    "name": "Reverse Mortgage (HECM & Jumbo 55+)",
+    "shortName": "Reverse 62+",
+    "categoryAccent": "veterans",
+    "tabGroup": "Refinance & Equity",
+    "tags": ["Refinance & Equity", "Purchase"],
+    "minCredit": 0,
+    "minDownLabel": "Age & Equity Based",
+    "minDownPct": 45,
+    "maxLoanLabel": "FHA HECM & Jumbo up to $4M",
+    "rateRange": "Fixed or Line of Credit Growth",
+    "summary": "Eliminate mandatory monthly principal & interest mortgage payments for California homeowners aged 62+ (or 55+ on proprietary jumbo).",
+    "bestFor": "Retirees aging in place or downsizing tax-smart",
+    "whoItFits": [
+      "Homeowners 62+ (HECM) or 55+ (Proprietary Jumbo) with substantial home equity",
+      "Seniors using HECM-for-Purchase to buy a retirement home with no monthly P&I"
+    ],
+    "documents": [
+      "HUD-approved reverse mortgage counseling certificate",
+      "Government photo ID & age verification",
+      "Property tax, HOA & homeowners insurance proof"
+    ],
+    "benefits": [
+      "No monthly principal or interest payment required while you live in the home",
+      "Non-recourse protection—you or your heirs never owe more than home value",
+      "Unused HECM credit line grows automatically over time"
+    ],
+    "faqs": [
+      {
+        "q": "Does the bank take ownership of my home?",
+        "a": "No—you retain 100% title ownership as long as you maintain the home and pay property taxes and homeowners insurance."
+      }
+    ]
+  },
+  {
+    "id": "commercial",
+    "code": "24 / COMMERCIAL",
+    "name": "Commercial & 5+ Unit Multifamily",
+    "shortName": "Commercial",
+    "categoryAccent": "jumbo",
+    "tabGroup": "Investor & Specialty",
+    "tags": ["Investor & Specialty", "Purchase", "Refinance & Equity"],
+    "minCredit": 660,
+    "minDownLabel": "25% – 30% Down",
+    "minDownPct": 25,
+    "maxLoanLabel": "$500,000 – $25,000,000",
+    "rateRange": "6.875% – 8.250%",
+    "summary": "Small-balance multifamily (5+ units), mixed-use, retail, office, and SBA 504/7(a) owner-user commercial mortgages across California.",
+    "bestFor": "5+ unit apartment & business property owners",
+    "whoItFits": [
+      "Investors buying 5+ unit apartment buildings or mixed-use California assets",
+      "Business owners acquiring their own warehouse, clinic, or office via SBA 504 (10% down)"
+    ],
+    "documents": [
+      "Property Rent Roll & Trailing 12-Month Operating Statement (T-12)",
+      "Personal financial statement (PFS) & entity documents"
+    ],
+    "benefits": [
+      "5, 7, and 10-year fixed terms with 25–30 year amortization",
+      "SBA 504 allows as little as 10% down for owner-occupied commercial spaces"
+    ],
+    "faqs": [
+      {
+        "q": "Does 1–4 units count as commercial?",
+        "a": "No, 1–4 residential units qualify for residential/DSCR loans; 5+ units require commercial multifamily financing."
+      }
+    ]
+  }
+]

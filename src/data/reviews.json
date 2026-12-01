@@ -1,0 +1,69 @@
+[
+  {
+    "id": "rev-1",
+    "author": "Marcus R.",
+    "city": "Irvine, CA",
+    "loanType": "12-Mo Bank Statement",
+    "loanOfficer": "Mike Basti",
+    "platform": "Google",
+    "rating": 5,
+    "savingsBadge": "Saved $482/mo vs retail bank",
+    "quote": "Big retail banks turned me down because of tax write-offs as a 1099 contractor. Save Financial pulled a wholesale bank statement loan with zero friction and closed our home in 18 days."
+  },
+  {
+    "id": "rev-2",
+    "author": "Elena & David K.",
+    "city": "Newport Beach, CA",
+    "loanType": "Conforming High-Balance",
+    "loanOfficer": "Ali Nakhjavani",
+    "platform": "Zillow",
+    "rating": 5,
+    "savingsBadge": "Beat bank rate by 0.375%",
+    "quote": "Ali shopped 20+ lenders and beat our private bank's locked Loan Estimate by three-eighths of a point with lower closing fees. Transparent numbers from day one."
+  },
+  {
+    "id": "rev-3",
+    "author": "Brandon T.",
+    "city": "San Diego, CA",
+    "loanType": "VA 0% Down Purchase",
+    "loanOfficer": "Mike Basti",
+    "platform": "Google",
+    "rating": 5,
+    "savingsBadge": "Closed in 19 days · $0 PMI",
+    "quote": "As an active-duty Navy officer relocating to San Diego, our seller wanted a 21-day close. Mike's fully underwritten pre-approval won us the house against cash offers."
+  },
+  {
+    "id": "rev-4",
+    "author": "Priya N.",
+    "city": "San Jose, CA",
+    "loanType": "DSCR Investor Loan",
+    "loanOfficer": "Mike Basti",
+    "platform": "Yelp",
+    "rating": 5,
+    "savingsBadge": "Closed in LLC · No tax returns",
+    "quote": "No W-2s or tax return headaches. Qualified our Bay Area duplex purely on projected rental income and closed smoothly inside our LLC."
+  },
+  {
+    "id": "rev-5",
+    "author": "Carlos M.",
+    "city": "Marina del Rey, CA",
+    "loanType": "Standalone HELOC",
+    "loanOfficer": "Ali Nakhjavani",
+    "platform": "Google",
+    "rating": 5,
+    "savingsBadge": "Kept 2.875% 1st mortgage",
+    "quote": "Needed $220K for an ADU build without touching our 2.875% first mortgage. Save Financial set up a standalone HELOC to 85% CLTV in two weeks."
+  },
+  {
+    "id": "rev-6",
+    "author": "Hannah S.",
+    "city": "Sacramento, CA",
+    "loanType": "FHA + CalHFA Purchase",
+    "loanOfficer": "Ali Nakhjavani",
+    "platform": "Zillow",
+    "rating": 5,
+    "savingsBadge": "3.5% down + grant layered",
+    "quote": "I thought buying in California as a solo teacher was impossible. Ali walked me through every disclosure and paired CalHFA assistance with a wholesale FHA rate."
+  }
+]
+

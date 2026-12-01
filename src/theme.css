@@ -1,0 +1,415 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   SAVE FINANCIAL / iLoanCA — DESIGN TOKENS & THEME SYSTEM
+   All colors are CSS custom properties mapped in tailwind.config.ts.
+   Default theme: "pacific" (Pacific Wholesale Hearth — Stitch reference)
+   Additional themes available in Settings: coral, lime, mint, lavender.
+   ========================================================================== */
+
+:root,
+[data-theme='pacific'] {
+  --bg: #f1f3f6;
+  --section: #e8ecf2;
+  --surface: #ffffff;
+  --tint: #eef1f6;
+  --hero: #203080;
+  --hero-deep: #02176b;
+  --hero-text: #ffffff;
+  --primary: #203080;
+  --on-primary: #ffffff;
+  --primary-soft: #e8f0f8;
+  --accent: #f08030;
+  --accent-hover: #de7224;
+  --accent-active: #ca651c;
+  --accent-bright: #ff8f3a;
+  --on-accent: #ffffff;
+  --accent-soft: #fdeee1;
+  --ink: #131a32;
+  --muted: #525974;
+  --border: #e1e5ee;
+  --success: #039855;
+  --success-soft: #e6f6ee;
+  --warning: #c25e18;
+  --warning-soft: #fdeee1;
+  --danger: #ba1a1a;
+  --danger-soft: #ffdad6;
+
+  /* Category Card Accents (4px top strip + matching pill chips) */
+  --cat-conforming-strip: #203080;
+  --cat-conforming-bg: #e8f0f8;
+  --cat-conforming-ink: #203080;
+
+  --cat-gov-strip: #f58f40;
+  --cat-gov-bg: #fdeee1;
+  --cat-gov-ink: #c25e18;
+
+  --cat-va-strip: #26a7ab;
+  --cat-va-bg: #e0f4f2;
+  --cat-va-ink: #0e7c78;
+
+  --cat-jumbo-strip: #5855bd;
+  --cat-jumbo-bg: #eae9f8;
+  --cat-jumbo-ink: #403e9c;
+
+  --ambient-desktop: #0e1428;
+  --bezel: #161b2e;
+  --shadow-card: 0 2px 4px -1px rgba(32, 48, 128, 0.04), 0 6px 16px -2px rgba(32, 48, 128, 0.06);
+  --shadow-float: 0 12px 32px -4px rgba(32, 48, 128, 0.14);
+}
+
+[data-theme='coral'] {
+  --bg: #fff5ea;
+  --section: #fff9f2;
+  --surface: #ffffff;
+  --tint: #fff0e0;
+  --hero: #ef5a78;
+  --hero-deep: #c93d5a;
+  --hero-text: #ffffff;
+  --primary: #ef5a78;
+  --on-primary: #ffffff;
+  --primary-soft: #fde8ed;
+  --accent: #f2c14e;
+  --accent-hover: #e2af38;
+  --accent-active: #c99724;
+  --accent-bright: #f2c14e;
+  --on-accent: #1d1520;
+  --accent-soft: #fef6df;
+  --ink: #241722;
+  --muted: #655260;
+  --border: #eeddd1;
+  --success: #0f7a53;
+  --success-soft: #e4f5ee;
+  --warning: #b35c00;
+  --warning-soft: #fdeee1;
+  --danger: #b42318;
+  --danger-soft: #fee4e2;
+  --cat-conforming-strip: #ef5a78;
+  --cat-conforming-bg: #fde8ed;
+  --cat-conforming-ink: #a62642;
+  --cat-gov-strip: #e07b39;
+  --cat-gov-bg: #fdeee1;
+  --cat-gov-ink: #9e4812;
+  --cat-va-strip: #0e7c78;
+  --cat-va-bg: #e0f4f2;
+  --cat-va-ink: #0e7c78;
+  --cat-jumbo-strip: #6d4c9c;
+  --cat-jumbo-bg: #efeaf8;
+  --cat-jumbo-ink: #4e317a;
+  --ambient-desktop: #1f141b;
+  --bezel: #241920;
+}
+
+[data-theme='lime'] {
+  --bg: #f1f2f8;
+  --section: #e8eaf2;
+  --surface: #ffffff;
+  --tint: #eaecf4;
+  --hero: #1e2420;
+  --hero-deep: #121714;
+  --hero-text: #ffffff;
+  --primary: #1e2420;
+  --on-primary: #ffffff;
+  --primary-soft: #e2e6e3;
+  --accent: #c6f135;
+  --accent-hover: #b4df24;
+  --accent-active: #9ec814;
+  --accent-bright: #9ec814;
+  --on-accent: #121714;
+  --accent-soft: #f2fcd1;
+  --ink: #161a18;
+  --muted: #525955;
+  --border: #dcdfea;
+  --success: #037a48;
+  --success-soft: #e3f5ec;
+  --warning: #9c5200;
+  --warning-soft: #fdeee1;
+  --danger: #b42318;
+  --danger-soft: #fee4e2;
+  --cat-conforming-strip: #1e2420;
+  --cat-conforming-bg: #e4e8e5;
+  --cat-conforming-ink: #1e2420;
+  --cat-gov-strip: #6b8e00;
+  --cat-gov-bg: #f1fad3;
+  --cat-gov-ink: #445d00;
+  --cat-va-strip: #0e7c78;
+  --cat-va-bg: #e0f4f2;
+  --cat-va-ink: #0e7c78;
+  --cat-jumbo-strip: #403e9c;
+  --cat-jumbo-bg: #eae9f8;
+  --cat-jumbo-ink: #403e9c;
+  --ambient-desktop: #121614;
+  --bezel: #181d1a;
+}
+
+[data-theme='mint'] {
+  --bg: #ecf7f5;
+  --section: #e2f2ef;
+  --surface: #ffffff;
+  --tint: #e4f3f0;
+  --hero: #0f4c4a;
+  --hero-deep: #083331;
+  --hero-text: #ffffff;
+  --primary: #0f4c4a;
+  --on-primary: #ffffff;
+  --primary-soft: #dff2ef;
+  --accent: #5eead4;
+  --accent-hover: #3dd9c1;
+  --accent-active: #23bfa8;
+  --accent-bright: #0f766e;
+  --on-accent: #072c2a;
+  --accent-soft: #d9fbf5;
+  --ink: #0d2625;
+  --muted: #466160;
+  --border: #cfe4e0;
+  --success: #037a48;
+  --success-soft: #e2f6ec;
+  --warning: #b35309;
+  --warning-soft: #fdeee1;
+  --danger: #b42318;
+  --danger-soft: #fee4e2;
+  --cat-conforming-strip: #0f4c4a;
+  --cat-conforming-bg: #dff2ef;
+  --cat-conforming-ink: #0f4c4a;
+  --cat-gov-strip: #d97724;
+  --cat-gov-bg: #fdeee1;
+  --cat-gov-ink: #a24d0b;
+  --cat-va-strip: #0e7c78;
+  --cat-va-bg: #d9fbf5;
+  --cat-va-ink: #075450;
+  --cat-jumbo-strip: #403e9c;
+  --cat-jumbo-bg: #eae9f8;
+  --cat-jumbo-ink: #403e9c;
+  --ambient-desktop: #0a2423;
+  --bezel: #0f2d2b;
+}
+
+[data-theme='lavender'] {
+  --bg: #f3f0ff;
+  --section: #ebe6fc;
+  --surface: #ffffff;
+  --tint: #ede8fd;
+  --hero: #35256b;
+  --hero-deep: #22164b;
+  --hero-text: #ffffff;
+  --primary: #35256b;
+  --on-primary: #ffffff;
+  --primary-soft: #e8e3fa;
+  --accent: #f9a8d4;
+  --accent-hover: #f485c1;
+  --accent-active: #e463a9;
+  --accent-bright: #be185d;
+  --on-accent: #2c1024;
+  --accent-soft: #fcebf4;
+  --ink: #1e163a;
+  --muted: #584e75;
+  --border: #ddd6f3;
+  --success: #037a48;
+  --success-soft: #e4f5ee;
+  --warning: #b35309;
+  --warning-soft: #fdeee1;
+  --danger: #b42318;
+  --danger-soft: #fee4e2;
+  --cat-conforming-strip: #35256b;
+  --cat-conforming-bg: #e8e3fa;
+  --cat-conforming-ink: #35256b;
+  --cat-gov-strip: #d97724;
+  --cat-gov-bg: #fdeee1;
+  --cat-gov-ink: #a24d0b;
+  --cat-va-strip: #0e7c78;
+  --cat-va-bg: #e0f4f2;
+  --cat-va-ink: #0e7c78;
+  --cat-jumbo-strip: #8338ec;
+  --cat-jumbo-bg: #f0e6fe;
+  --cat-jumbo-ink: #5a189a;
+  --ambient-desktop: #18112e;
+  --bezel: #1e1538;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Prevent accidental horizontal scroll & hide visible scrollbars globally */
+  * {
+    box-sizing: border-box;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  *::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+#app-shell.is-drag-scrolling,
+#app-shell.is-drag-scrolling * {
+  cursor: grabbing !important;
+  user-select: none !important;
+}
+
+/* Mobile & Tablet fixed shell using --app-h visualViewport fallback */
+#app-shell {
+  position: fixed;
+  inset: 0;
+  height: var(--app-h, 100%);
+  width: 100%;
+  background-color: var(--bg);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Desktop & Laptop (1025px+ with fine pointer/hover): Redmi 12 5G frame or full widescreen */
+@media (min-width: 1025px) and (hover: hover) and (pointer: fine) {
+  #desktop-stage {
+    position: fixed;
+    inset: 0;
+    background:
+      radial-gradient(circle at 20% 20%, rgba(240, 128, 48, 0.14), transparent 45%),
+      radial-gradient(circle at 80% 80%, rgba(32, 48, 128, 0.35), transparent 50%),
+      var(--ambient-desktop);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 52px 24px 18px;
+    overflow: hidden;
+  }
+
+  #phone-bezel {
+    width: min(440px, calc(100vw - 48px));
+    height: min(940px, calc(100vh - 70px));
+    padding: 8px;
+    border-radius: 34px;
+    background: linear-gradient(145deg, #232838, #12151f);
+    box-shadow:
+      0 28px 72px rgba(0, 0, 0, 0.55),
+      inset 0 0 0 1.5px rgba(255, 255, 255, 0.16);
+    transform: none;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Redmi 12 5G right-edge volume rocker & power button */
+  #desktop-stage:not(.is-widescreen) #phone-bezel::before {
+    content: '';
+    position: absolute;
+    right: -3px;
+    top: 155px;
+    width: 3px;
+    height: 76px;
+    border-radius: 0 3px 3px 0;
+    background: #2f3547;
+  }
+
+  #desktop-stage:not(.is-widescreen) #phone-bezel::after {
+    content: '';
+    position: absolute;
+    right: -3px;
+    top: 252px;
+    width: 3px;
+    height: 46px;
+    border-radius: 0 3px 3px 0;
+    background: #2f3547;
+  }
+
+  #phone-bezel #app-shell {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: 100%;
+    border-radius: 26px;
+    overflow: hidden;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  }
+
+  /* Redmi 12 5G subtle top punch-hole clearance in desktop frame */
+  #desktop-stage:not(.is-widescreen) #app-shell > header {
+    padding-top: 12px;
+  }
+
+  /* Match mobile/inspect responsive behavior inside the Redmi 12 5G desktop frame */
+  #desktop-stage:not(.is-widescreen) #app-shell .sm\:grid-cols-2,
+  #desktop-stage:not(.is-widescreen) #app-shell .md\:grid-cols-2,
+  #desktop-stage:not(.is-widescreen) #app-shell .lg\:grid-cols-3 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+
+  #desktop-stage:not(.is-widescreen) #app-shell .sm\:grid-cols-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Expanded desktop view toggle */
+  #desktop-stage.is-widescreen #phone-bezel {
+    width: min(1280px, calc(100vw - 48px));
+    height: min(880px, calc(100vh - 76px));
+    padding: 0;
+    border-radius: 20px;
+    transform: none;
+    background: transparent;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.4);
+  }
+
+  #desktop-stage.is-widescreen #phone-bezel #app-shell {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+  }
+}
+
+/* Custom utility helpers */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Respect reduced motion everywhere */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes routeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-route-in {
+  animation: routeSlideIn 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}

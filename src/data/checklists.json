@@ -1,0 +1,75 @@
+{
+  "base": [
+    {
+      "id": "gov-id",
+      "title": "Government-Issued Photo ID",
+      "description": "Valid California driver's license, state ID, or unexpired U.S./foreign passport.",
+      "acceptedFormats": "PDF, JPG, PNG (max 15 MB)",
+      "requiredFor": "All borrowers"
+    },
+    {
+      "id": "bank-statements-2mo",
+      "title": "Last 2 Months Bank & Investment Statements",
+      "description": "All pages (even blank pages) of checking, savings, brokerage, or retirement accounts used for down payment & reserves.",
+      "acceptedFormats": "PDF, JPG, PNG (max 15 MB)",
+      "requiredFor": "All borrowers"
+    }
+  ],
+  "w2": [
+    {
+      "id": "pay-stubs-30d",
+      "title": "Most Recent 30 Days of Pay Stubs",
+      "description": "Consecutive pay stubs showing year-to-date gross earnings and deductions.",
+      "acceptedFormats": "PDF, JPG, PNG (max 15 MB)",
+      "requiredFor": "W-2 Employees"
+    },
+    {
+      "id": "w2-2yr",
+      "title": "Last 2 Years of W-2 Statements",
+      "description": "Complete W-2 forms from all employers over the past 24 months.",
+      "acceptedFormats": "PDF, JPG, PNG (max 15 MB)",
+      "requiredFor": "W-2 Employees"
+    }
+  ],
+  "self_employed": [
+    {
+      "id": "se-tax-returns",
+      "title": "2 Years Personal & Business Tax Returns (or Alt-Doc)",
+      "description": "Full 1040s + K-1s/1120S for conventional, OR upload 12–24 months business bank statements, OR CPA-prepared P&L.",
+      "acceptedFormats": "PDF (max 15 MB)",
+      "requiredFor": "Self-Employed / 1099"
+    },
+    {
+      "id": "se-bank-12-24",
+      "title": "12–24 Months Business Bank Statements (or CPA P&L)",
+      "description": "Complete consecutive monthly PDFs for Bank Statement or CPA P&L wholesale programs.",
+      "acceptedFormats": "PDF (max 15 MB)",
+      "requiredFor": "Bank Statement / P&L"
+    }
+  ],
+  "refinance": [
+    {
+      "id": "mortgage-statement",
+      "title": "Current Mortgage Statement(s)",
+      "description": "Most recent monthly statement showing balance, rate, escrow, and servicer address.",
+      "acceptedFormats": "PDF, JPG, PNG (max 15 MB)",
+      "requiredFor": "Refinance / HELOC"
+    },
+    {
+      "id": "hoi-dec-page",
+      "title": "Homeowners Insurance Declaration Page",
+      "description": "Current active hazard/homeowners policy summary showing dwelling coverage and annual premium.",
+      "acceptedFormats": "PDF, JPG, PNG (max 15 MB)",
+      "requiredFor": "Refinance / HELOC"
+    }
+  ],
+  "dscr": [
+    {
+      "id": "lease-or-rent-schedule",
+      "title": "Executed Lease Agreement or Market Rent Schedule",
+      "description": "Current tenant lease (or projected market rent summary for vacant acquisitions).",
+      "acceptedFormats": "PDF, JPG, PNG (max 15 MB)",
+      "requiredFor": "DSCR Investors"
+    }
+  ]
+}
